@@ -1,0 +1,8 @@
+# MCP SDK
+mcp[cli]
+
+# Spotify API
+spotipy
+
+# Environment variables
+python-dotenv
